@@ -12,13 +12,13 @@ document.addEventListener('DOMContentLoaded', () => {
           label: 'Proficiency',
           data: data.map(db => db.percentage),
           backgroundColor: [
-            'rgba(153, 27, 27, 0.8)',
-            'rgba(153, 27, 27, 0.7)',
-            'rgba(153, 27, 27, 0.6)',
-            'rgba(153, 27, 27, 0.5)',
-            'rgba(153, 27, 27, 0.4)'
+            'rgba(221, 119, 108, 0.8)',
+            'rgba(221, 119, 108, 0.7)',
+            'rgba(221, 119, 108, 0.6)',
+            'rgba(221, 119, 108, 0.5)',
+            'rgba(221, 119, 108, 0.4)'
           ],
-          borderColor: '#991b1b',
+          borderColor: '#dd776c',
           borderWidth: 1
         }]
       },
@@ -43,10 +43,10 @@ document.addEventListener('DOMContentLoaded', () => {
             beginAtZero: true,
             max: 100,
             grid: {
-              color: 'rgba(255, 255, 255, 0.1)'
+              color: '#3c312e'
             },
             ticks: {
-              color: '#e5e5e5',
+              color: '#f3eae2',
               callback: function(value) {
                 return value + '%';
               }
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
               display: false
             },
             ticks: {
-              color: '#e5e5e5',
+              color: '#f3eae2',
               font: {
                 size: 11
               }

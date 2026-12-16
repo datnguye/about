@@ -30,6 +30,8 @@
     let abortController = null;
     const REQUEST_TIMEOUT_MS = 30000;
 
+    urlInput.value = new URLSearchParams(location.search).get("url") || "";
+
     form.addEventListener("submit", function (e) {
         e.preventDefault();
         if (roastInProgress) return;

@@ -6,81 +6,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404 - Page Not Found | {{ config.title }}</title>
     <meta name="description" content="Oops! The page you're looking for doesn't exist.">
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/css/style.css">
+    {% include "partials/head_assets.html" %}
     <link rel="stylesheet" href="/css/404.css">
 </head>
-<body class="bg-[var(--background)] text-[var(--text)] transition-colors duration-300 font-sans relative">
-    <!-- Animated Background Elements -->
-    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
-        <!-- Floating bubbles -->
-        <div class="absolute top-20 left-10 w-20 h-20 md:w-32 md:h-32 lg:w-40 lg:h-40 rounded-full bg-[var(--primary)] opacity-10 floating floating-bubble-1"></div>
-        <div class="absolute bottom-10 right-20 w-32 h-32 md:w-48 md:h-48 lg:w-60 lg:h-60 rounded-full bg-[var(--secondary)] opacity-10 floating floating-bubble-2"></div>
-        <div class="absolute top-1/3 right-1/4 w-16 h-16 md:w-24 md:h-24 lg:w-32 lg:h-32 rounded-full bg-[var(--primary)] opacity-10 floating hidden sm:block floating-bubble-3"></div>
-        
-        <!-- Orbiting circles -->
-        <div class="orbit orbit-1"></div>
-        <div class="orbit orbit-2"></div>
-        <div class="orbit orbit-3"></div>
-        
-        <!-- Floating tech icons -->
-        <div class="floating-icon icon-1"><i class="fas fa-database"></i></div>
-        <div class="floating-icon icon-2"><i class="fas fa-code"></i></div>
-        <div class="floating-icon icon-3"><i class="fas fa-server"></i></div>
-        <div class="floating-icon icon-4"><i class="fas fa-terminal"></i></div>
-        <div class="floating-icon icon-5"><i class="fas fa-bug"></i></div>
-        <div class="floating-icon icon-6"><i class="fas fa-search"></i></div>
-    </div>
-
-    <div class="container mx-auto px-4 py-8 max-w-5xl min-h-screen flex flex-col relative z-10">
+<body class="font-sans">
+    <div class="container mx-auto px-4 py-3 max-w-6xl min-h-screen flex flex-col">
         <!-- Navigation -->
         {% set current_path = "/404" %}
         {% include "partials/navigation.html" %}
         
-        <!-- 404 Content -->
-        <div class="flex-grow flex items-center justify-center relative py-8">
-            <div class="text-center space-y-8">
-                <!-- Error Code with Enhanced Glitch Effect -->
-                <div class="error-code glitch text-[var(--primary)] bounce-in">
-                    404
-                </div>
-                
-                <!-- Error Message with Fade In Animation -->
-                <div class="space-y-4 fade-in-up delay-1 px-4">
-                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold">
-                        Whoops! This Page Went Missing
-                    </h1>
-                    <p class="text-base sm:text-lg text-[var(--text)] opacity-80 max-w-lg mx-auto">
-                        The page you're looking for went fishing in the data lake. 
-                        Our SQL detectives found only a NULL value and it probably joined that exclusive club of "works on localhost but nowhere else."
-                    </p>
-                </div>
-                
-                <!-- Action Buttons with Staggered Animation -->
-                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in-up delay-2">
-                    <a href="/" class="px-6 py-3 bg-[var(--primary)] text-white rounded-lg hover:bg-opacity-90 hover:scale-105 transition-all duration-300 flex items-center gap-2">
-                        <i class="fas fa-home"></i>
-                        Back to Home
-                    </a>
-                    <a href="/blog" class="px-6 py-3 border-2 border-[var(--primary)] text-[var(--primary)] rounded-lg hover:bg-[var(--primary)] hover:text-white hover:scale-105 transition-all duration-300 flex items-center gap-2">
-                        <i class="fas fa-blog"></i>
-                        Read Blog Posts
-                    </a>
-                </div>
-                
-                <!-- Animated SQL Query with Typing Effect -->
-                <div class="mt-8 sm:mt-12 p-3 sm:p-4 bg-[var(--surface)] rounded-lg max-w-lg mx-auto fade-in-up delay-3 mx-4 sm:mx-auto">
-                    <code class="text-xs sm:text-sm text-[var(--text)] opacity-70 block text-left overflow-x-auto">
-                        <span class="code-line block whitespace-nowrap">SELECT * FROM pages WHERE url = '{{ current_url | default(value="/404") }}';</span>
-                        <span class="code-line block text-red-500">-- 0 rows returned</span>
-                        <span class="code-line block text-yellow-500 whitespace-nowrap">-- Time to debug this query...<span class="typing-cursor"></span></span>
-                    </code>
+        <main class="flex-grow grid lg:grid-cols-2 gap-10 items-center py-8">
+            <div>
+                <p class="error-code">404</p>
+                <h1 class="text-2xl md:text-3xl font-bold mb-4">Whoops! This Page Went Missing</h1>
+                <p class="muted leading-relaxed mb-8">
+                    The page you're looking for went fishing in the data lake.
+                    Our SQL detectives found only a NULL value and it probably joined that exclusive club of "works on localhost but nowhere else."
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="/" class="btn btn-primary"><i class="fas fa-home"></i>Back to Home</a>
+                    <a href="/blog" class="btn"><i class="fas fa-blog"></i>Read Blog Posts</a>
                 </div>
             </div>
-        </div>
+            <div class="session">
+                <div class="session-bar"><span>~/about</span><span>exit 404</span></div>
+                <div class="session-log">
+                    <p class="session-user">open this page</p>
+                    <div class="session-step">
+                        Query(pages)
+                        <div class="session-output"><span class="tok-key">SELECT</span> * <span class="tok-key">FROM</span> pages<br><span class="tok-key">WHERE</span> url = <span id="missing-url" class="tok-val">'/404'</span>;</div>
+                    </div>
+                    <p class="session-step">0 rows returned</p>
+                    <p class="session-step">Time to debug this query... <span class="cursor"></span></p>
+                </div>
+            </div>
+        </main>
 
         {% include "partials/footer.html" %}
     </div>

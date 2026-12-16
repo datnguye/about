@@ -1,0 +1,39 @@
+{% if visual == "tsql" %}
+<ol class="visual sql-script">
+    <li><b>BEGIN TRY</b></li>
+    <li>    <b>EXEC</b> dbo.RunFaster;</li>
+    <li><b>END TRY</b></li>
+    <li><b>BEGIN CATCH</b></li>
+    <li>    <b>PRINT</b> <i>N'Sorry. Pretty please?'</i>;</li>
+    <li>    <b>WAITFOR DELAY</b> <i>'00:00:03'</i>;</li>
+    <li>    <b>EXEC</b> dbo.RunFaster;</li>
+    <li><b>END CATCH</b>;</li>
+</ol>
+{% elif visual == "alerts" %}
+<ul class="visual alerts">
+    <li><i class="fas fa-bell" aria-hidden="true"></i><p>Pipeline failed</p><time>3:00 AM</time></li>
+    <li><i class="fas fa-rotate-right" aria-hidden="true"></i><p>Retry 3 of 3 failed too</p><time>3:12 AM</time></li>
+    <li><i class="fas fa-mug-hot" aria-hidden="true"></i><p>It was a timezone. It's always a timezone.</p><time>3:47 AM</time></li>
+</ul>
+{% elif visual == "lineage" %}
+<figure class="visual lineage">
+    <svg viewBox="0 0 380 190" role="img" aria-label="dbt lineage: raw_chaos and raw_coffee flow through staging models into fct_clarity">
+        <path d="M108 35H136M108 155H136M244 35C262 35 254 95 272 95M244 155C262 155 254 95 272 95"/>
+        <g><rect x="1" y="15" width="107" height="40" rx="10"/><text x="54" y="40">raw_chaos</text></g>
+        <g><rect x="1" y="135" width="107" height="40" rx="10"/><text x="54" y="160">raw_coffee</text></g>
+        <g><rect x="137" y="15" width="107" height="40" rx="10"/><text x="190" y="40">stg_chaos</text></g>
+        <g><rect x="137" y="135" width="107" height="40" rx="10"/><text x="190" y="160">stg_coffee</text></g>
+        <g class="mart"><rect x="272" y="75" width="107" height="40" rx="10"/><text x="325" y="100">fct_clarity</text></g>
+    </svg>
+</figure>
+{% elif visual == "harness" %}
+<figure class="visual harness">
+    <div class="harness-ring" aria-hidden="true">
+        {% for icon in ["fa-brain", "fa-wrench", "fa-book", "fa-shield-halved", "fa-database"] %}
+        <span style="--angle: {{ loop.index0 * 72 }}deg"><i class="fas {{ icon }}"></i></span>
+        {% endfor %}
+    </div>
+    <div class="icon-tile icon-tile-lg" aria-hidden="true"><i class="fas fa-robot"></i></div>
+    <figcaption>But what is a table, really?</figcaption>
+</figure>
+{% endif %}

@@ -1,39 +1,43 @@
-<header class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-6">
+<header class="resume-header flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-6">
     <div>
         <div class="flex items-center gap-4 mb-2">
             <img src="{{ section.extra.avatar }}" alt="{{ section.extra.avatar_alt }}" class="w-24 h-24 rounded-full object-cover shadow-lg border-4 border-[var(--primary)] opacity-90">
             <div>
-                <h1 class="text-3xl font-bold mb-1">{{ section.extra.name }} {{ section.extra.emoji_flag }}</h1>
-                <h2 class="text-xl text-[var(--primary)] font-semibold">{{ section.extra.title }}</h2>
+                <h1 class="text-3xl font-bold mb-1">{{ section.extra.name }}</h1>
+                <h2 class="text-xl text-[var(--accent)] font-semibold">{{ section.extra.title }}</h2>
             </div>
         </div>
-        <p class="text-sm font-mono mb-2">{{ section.extra.tagline }}</p>
+        <div class="my-3">{% set traits = section.extra.traits %}{% include "partials/traits.html" %}</div>
         <p class="text-sm opacity-80 max-w-lg">{{ section.extra.bio }}</p>
         <div class="flex flex-wrap gap-2 mt-2">
             {% for tag in section.extra.tags %}
-            <span class="text-xs bg-[var(--primary)] bg-opacity-10 px-2 py-1 rounded">#{{ tag }}</span>
+            <span class="tag">#{{ tag }}</span>
             {% endfor %}
         </div>
     </div>
-    <div class="flex flex-col items-end">
+    <div class="flex flex-col items-start md:items-end">
         <div class="flex items-center mb-2">
-            <i class="fas fa-envelope mr-2 text-[var(--primary)]"></i>
+            <i class="fas fa-envelope mr-2 text-[var(--accent)]"></i>
             <span class="text-sm"><a href="mailto:{{ section.extra.contact.email }}">{{ section.extra.contact.email }}</a></span>
         </div>
-        <div class="flex items-center mb-2 phone-hidden">
-            <i class="fas fa-phone mr-2 text-[var(--primary)]"></i>
+        <div class="print-only">
+            <i class="fas fa-globe mr-2 text-[var(--accent)]"></i>
+            <span class="text-sm"><a href="{{ section.extra.contact.website }}">{{ section.extra.contact.website | replace(from="https://", to="") }}</a></span>
+        </div>
+        <div class="print-only">
+            <i class="fas fa-phone mr-2 text-[var(--accent)]"></i>
             <span class="text-sm">{{ section.extra.contact.phone }}</span>
         </div>
         <div class="flex items-center mb-2">
-            <i class="fas fa-map-marker-alt mr-2 text-[var(--primary)]"></i>
+            <i class="fas fa-map-marker-alt mr-2 text-[var(--accent)]"></i>
             <span class="text-sm">{{ section.extra.contact.location }}</span>
         </div>
         <div class="flex items-center mb-2">
-            <i class="fab fa-linkedin mr-2 text-[var(--primary)]"></i>
+            <i class="fab fa-linkedin mr-2 text-[var(--accent)]"></i>
             <span class="text-sm"><a href="{{ section.extra.contact.linkedin }}">{{ section.extra.contact.linkedin | replace(from="https://www.", to="") }}</a></span>
         </div>
         <div class="flex items-center">
-            <i class="fab fa-github mr-2 text-[var(--primary)]"></i>
+            <i class="fab fa-github mr-2 text-[var(--accent)]"></i>
             <span class="text-sm"><a href="{{ section.extra.contact.github }}">{{ section.extra.contact.github | replace(from="https://", to="") }}</a></span>
         </div>
     </div>

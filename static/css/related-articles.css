@@ -9,7 +9,7 @@
     transform: translateY(-50%);
     z-index: 10;
     background: var(--card);
-    border: 1px solid rgba(var(--text-rgb), 0.2);
+    border: 1px solid var(--border);
     border-radius: 50%;
     width: 2.5rem;
     height: 2.5rem;
@@ -24,7 +24,7 @@
 
 .related-articles-nav-btn:hover {
     background: var(--primary);
-    color: white;
+    color: var(--on-primary);
     opacity: 1;
 }
 
@@ -55,7 +55,7 @@
 .related-article-card {
     flex: none;
     width: 20rem;
-    border: 1px solid rgba(var(--text-rgb), 0.2);
+    border: 1px solid var(--border);
     border-radius: 0.5rem;
     padding: 1rem;
     transition: box-shadow 0.3s ease;
@@ -75,7 +75,7 @@
 }
 
 .related-article-title a {
-    color: var(--primary);
+    color: var(--accent);
     text-decoration: none;
     transition: opacity 0.3s ease;
 }
@@ -109,7 +109,7 @@
 .related-article-tag {
     font-size: 0.75rem;
     padding: 0.25rem 0.5rem;
-    background: rgba(var(--text-rgb), 0.1);
+    background: var(--border);
     color: var(--text);
     border-radius: 0.25rem;
     transition: all 0.3s ease;
@@ -117,7 +117,7 @@
 
 .related-article-tag.shared {
     background: var(--primary);
-    color: white;
+    color: var(--on-primary);
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 

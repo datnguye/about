@@ -71,4 +71,4 @@ OPENROUTER_API_KEY=your_openrouter_api_key
 
 ## Related Blog Post
 
-Read the full article: [User Intent & Prompting: Making LLMs understand what you really want](https://about.datnguyen.de/blog/internal/context-engineering-deep-dive-part-1-user-intent-prompting/)
+Read the full article: [User Intent & Prompting: Making LLMs understand what you really want](https://about.datnguye.me/blog/internal/context-engineering-deep-dive-part-1-user-intent-prompting/)

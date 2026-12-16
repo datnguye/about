@@ -33,6 +33,16 @@
         }
     });
 
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== '/' || e.metaKey || e.ctrlKey || e.target.closest('input, textarea, [contenteditable]')) return;
+        e.preventDefault();
+        if (mq.matches) {
+            document.getElementById('search-input').focus();
+        } else {
+            openSearch();
+        }
+    });
+
     var mq = window.matchMedia('(min-width: 768px)');
     function syncToBreakpoint(ev) {
         if (ev.matches) {

@@ -40,7 +40,7 @@ function cleanupRateLimitMap() {
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    const allowedOrigins = (env.ALLOWED_ORIGINS || "https://about.datnguyen.de")
+    const allowedOrigins = (env.ALLOWED_ORIGINS || "https://about.datnguye.me")
       .split(",")
       .map((o) => o.trim());
     const isAllowed = allowedOrigins.includes(origin);

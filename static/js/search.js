@@ -30,7 +30,7 @@ async function initializeSearchData() {
         articles.forEach(article => {
             const titleEl = article.querySelector('h2 a');
             const descEl = article.querySelector('p');
-            const tagsEls = article.querySelectorAll('span[class*="bg-"][class*="primary"]');
+            const tagsEls = article.querySelectorAll('.tag');
             
             if (titleEl && descEl) {
                 const tags = Array.from(tagsEls).map(el => el.textContent.replace('#', '').trim());
@@ -143,7 +143,7 @@ function displaySearchResults(results, query) {
                    class="block p-3 rounded-lg hover:bg-[var(--background)] transition-colors">
                     <h4 class="font-semibold text-sm mb-1">${highlightedTitle}</h4>
                     <p class="text-xs opacity-70">${highlightedSnippet}</p>
-                    <span class="text-xs text-[var(--primary)] mt-1 inline-flex items-center gap-1">
+                    <span class="text-xs text-[var(--accent)] mt-1 inline-flex items-center gap-1">
                         <i class="fas ${iconClass} text-xs"></i>
                     </span>
                 </a>
@@ -178,7 +178,7 @@ function createSnippet(text, query, maxLength) {
 // Highlight matching text
 function highlightText(text, query) {
     const regex = new RegExp(`(${query})`, 'gi');
-    return text.replace(regex, '<mark class="bg-[var(--primary)] bg-opacity-30 px-1 rounded">$1</mark>');
+    return text.replace(regex, '<mark class="search-hit">$1</mark>');
 }
 
 // Initialize search when DOM is loaded

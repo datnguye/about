@@ -105,7 +105,7 @@
 }
 
 .author-social a {
-    color: var(--primary);
+    color: var(--accent);
     font-size: 1rem;
     transition: all 0.2s ease;
     text-decoration: none;
@@ -120,7 +120,7 @@
 .toggle-btn {
     background: none;
     border: none;
-    color: var(--primary);
+    color: var(--accent);
     font-size: 1rem;
     cursor: pointer;
     padding: 4px;
@@ -139,7 +139,7 @@
 
 .toggle-btn:hover {
     background: var(--primary);
-    color: white;
+    color: var(--on-primary);
     transform: scale(1.1);
 }
 

@@ -4,9 +4,12 @@ template = "resume.html"
 
 [extra]
 name = "Dat Nguyen"
-emoji_flag = "🇻🇳"
-title = "Data & AI @ Tech Lead"
-tagline = "👨‍💻 a Dad engineer · 🩸 a blood of Data · 💻 a Coder"
+title = "Data & AI Consultant cum Tech Lead"
+traits = [
+    { icon = "fas fa-baby-carriage", text = "a Dad engineer" },
+    { icon = "fas fa-droplet", text = "a blood of Data & AI" },
+    { icon = "fas fa-terminal", text = "an Agentic Coder" },
+]
 bio = "With data literally in my name and AI in my veins, I help companies make smarter decisions than my phone's autocorrect. From transforming messy spreadsheets into insightful dashboards to building data pipelines that actually work at 3 AM, I specialize in turning your \"I think\" into \"I know\" with the power of cloud-scale analytics and a dash of machine learning magic."
 avatar = "/images/avatar.jpg"
 avatar_alt = "Dat Nguyen"
@@ -30,6 +33,7 @@ skills_tools = [
 ]
 
 [extra.contact]
+website = "https://about.datnguye.me"
 email = "datnguyen.it09@gmail.com"
 phone = "+84 979 414 691"
 location = "Ho Chi Minh, Vietnam"
@@ -37,7 +41,7 @@ linkedin = "https://www.linkedin.com/in/datnguye"
 github = "https://github.com/datnguye"
 
 [[extra.awards]]
-emoji = "🏆"
+icon_class = "fas fa-trophy"
 title = "Value Champion - Excellence"
 organization = "Infinite Lambda"
 year = "2024"
@@ -52,7 +56,7 @@ icon = "/images/dbt-icon.png"
 description = ""
 
 [[extra.certifications]]
-emoji = "❄️"
+icon_class = "fas fa-snowflake"
 title = "SnowPro Advanced: Architect"
 organization = "Snowflake"
 year = "2026"
@@ -75,28 +79,25 @@ gpa = "7.89/10"
 description = ""
 
 [[extra.languages]]
-emoji = "🇻🇳"
 name = "Vietnamese"
 level = "Native"
 percentage = 100
 description = ""
 
 [[extra.languages]]
-emoji = "🇬🇧"
 name = "English"
 level = "Professional"
 percentage = 85
 description = "Good at verbal communication. Excellent at reading and writing technical documents."
 
 [[extra.languages]]
-emoji = "🇫🇷"
 name = "French"
 level = "Basic"
 percentage = 30
 description = "A2 level. Limited for working environment."
 
 [[extra.references]]
-emoji = "👤"
+icon_class = "fas fa-user"
 name = "Mrs Huyen Sutton"
 title = "Development Team Lead - DBA of Titan DMS"
 email = "huyen.sutton@titandms.com.au"
@@ -160,7 +161,7 @@ responsibilities = [
 
 [[extra.experience]]
 current = true
-title = "Data Consultant cum Tech Lead"
+title = "Data & AI Consultant cum Tech Lead"
 company = "Infinite Lambda"
 period = "Jan 2022 - Present"
 responsibilities = [

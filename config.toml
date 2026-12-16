@@ -1,7 +1,7 @@
 # The URL the site will be built for
 title = "About | Dat Nguyen"
-description = "Data & AI Consultant | Turning Coffee ☕ into Code 💻 and Chaos into Charts 📈"
-base_url = "https://about.datnguyen.de"
+description = "Data & AI Consultant | Turning Coffee into Code and Chaos into Charts"
+base_url = "https://about.datnguye.me"
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true

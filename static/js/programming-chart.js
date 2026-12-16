@@ -1,3 +1,6 @@
+Chart.defaults.font.family = 'Montserrat, sans-serif';
+document.fonts.ready.then(() => Object.values(Chart.instances).forEach(chart => chart.update()));
+
 document.addEventListener('DOMContentLoaded', () => {
   // Initialize Programming Languages Radar Chart
   const radarCtx = document.getElementById('programmingRadarChart');
@@ -14,18 +17,18 @@ document.addEventListener('DOMContentLoaded', () => {
           borderColor: '#ffffff',
           backgroundColor: 'rgba(255, 255, 255, 0.2)',
           pointBackgroundColor: '#ffffff',
-          pointBorderColor: '#1a1a1a',
+          pointBorderColor: '#191413',
           pointHoverBackgroundColor: '#ffffff',
           pointHoverBorderColor: '#ffffff'
         }, {
           label: 'Preference',
           data: data.map(lang => lang.preference * 10), // Convert to percentage
-          borderColor: '#991b1b',
-          backgroundColor: 'rgba(153, 27, 27, 0.2)',
-          pointBackgroundColor: '#991b1b',
+          borderColor: '#ee9287',
+          backgroundColor: 'rgba(238, 146, 135, 0.2)',
+          pointBackgroundColor: '#ee9287',
           pointBorderColor: '#fff',
           pointHoverBackgroundColor: '#fff',
-          pointHoverBorderColor: '#991b1b'
+          pointHoverBorderColor: '#ee9287'
         }]
       },
       options: {
@@ -39,19 +42,19 @@ document.addEventListener('DOMContentLoaded', () => {
         scales: {
           r: {
             angleLines: {
-              color: 'rgba(255, 255, 255, 0.1)'
+              color: '#3c312e'
             },
             grid: {
-              color: 'rgba(255, 255, 255, 0.1)'
+              color: '#3c312e'
             },
             pointLabels: {
-              color: '#e5e5e5',
+              color: '#f3eae2',
               font: {
                 size: 11
               }
             },
             ticks: {
-              color: '#e5e5e5',
+              color: '#f3eae2',
               backdropColor: 'transparent',
               stepSize: 20,
               display: false

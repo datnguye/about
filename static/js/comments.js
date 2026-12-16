@@ -12,12 +12,12 @@ function initGiscusComments() {
             if (!giscusFrame) {
                 commentsSection.innerHTML = `
                     <div style="background: rgba(255, 165, 0, 0.1); border: 2px solid rgba(255, 165, 0, 0.3); border-radius: 8px; padding: 2rem; text-align: center;">
-                        <h3 style="color: #FFA500; margin-bottom: 1rem;">📝 Enable GitHub Discussions</h3>
+                        <h3 style="color: #FFA500; margin-bottom: 1rem;">Enable GitHub Discussions</h3>
                         <p style="margin-bottom: 1.5rem;">Comments require GitHub Discussions to be enabled:</p>
                         <ol style="text-align: left; display: inline-block; margin-bottom: 1.5rem; line-height: 1.8;">
                             <li>Go to your <a href="https://github.com/datnguye/about/settings" target="_blank" style="color: var(--primary);">repository settings</a></li>
                             <li>Scroll to "Features" section</li>
-                            <li>Check ✅ <strong>Discussions</strong></li>
+                            <li>Check <strong>Discussions</strong></li>
                             <li>Refresh this page</li>
                         </ol>
                         <p style="margin-top: 1.5rem; font-size: 0.9rem; opacity: 0.8;">

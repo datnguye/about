@@ -1,11 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
 #context-engineering-diagram {
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #0d1117;
+    font-family: Montserrat, sans-serif;
+    background: var(--background);
     border-radius: 12px;
     padding: 20px;
-    border: 1px solid #30363d;
+    border: 1px solid var(--border);
 }
 
 #context-engineering-diagram svg {
@@ -50,7 +48,7 @@
 }
 
 .relationship-label {
-    font-family: "Inter", sans-serif;
+    font-family: Montserrat, sans-serif;
     font-weight: 500;
 }
 

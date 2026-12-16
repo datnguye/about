@@ -47,4 +47,4 @@ OPENROUTER_API_KEY=your_openrouter_api_key
 
 ## Related Blog Post
 
-Read the full article: [Agents & Reasoning: How LLMs actually think through complex problems](https://about.datnguyen.de/blog/internal/context-engineering-deep-dive-part-2-agents-reasoning/)
+Read the full article: [Agents & Reasoning: How LLMs actually think through complex problems](https://about.datnguye.me/blog/internal/context-engineering-deep-dive-part-2-agents-reasoning/)

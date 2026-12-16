@@ -19,7 +19,7 @@
 
 .comments-header h2 i {
     font-size: 1.4rem;
-    color: var(--primary);
+    color: var(--accent);
 }
 
 .comments-header p {
@@ -68,12 +68,12 @@
     border: 1px solid rgba(255, 0, 0, 0.3);
     border-radius: 8px;
     padding: 1rem;
-    color: #ff4444;
+    color: #ee9287;
     text-align: center;
 }
 
 .comments-info {
-    background: rgba(59, 130, 246, 0.1);
+    background: rgba(221, 119, 108, 0.1);
     border-left: 4px solid var(--primary);
     padding: 1rem;
     margin-bottom: 1.5rem;
@@ -87,7 +87,7 @@
 }
 
 .comments-info a {
-    color: var(--primary);
+    color: var(--accent);
     text-decoration: none;
     font-weight: 500;
 }

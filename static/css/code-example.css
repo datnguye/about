@@ -15,7 +15,7 @@
 }
 
 .code-example summary:hover {
-  background-color: rgba(239, 68, 68, 0.1);
+  background-color: rgba(221, 119, 108, 0.1);
 }
 
 .code-example-content {
@@ -37,7 +37,7 @@
 }
 
 .code-example-content code {
-  font-family: 'Courier New', monospace;
+  font-family: var(--mono);
   font-size: 0.9em;
 }
 
@@ -128,7 +128,7 @@
   margin: 0 0 0.5em 0;
   font-size: 1.1em;
   font-weight: bold;
-  color: var(--primary);
+  color: var(--accent);
   border-bottom: 1px solid var(--border);
   padding-bottom: 0.25em;
 }
@@ -140,7 +140,7 @@
   border: 1px solid var(--border);
   border-radius: 6px;
   overflow-x: auto;
-  font-family: 'Courier New', Monaco, 'Cascadia Code', monospace;
+  font-family: var(--mono);
   font-size: 0.9em;
   line-height: 1.4;
   max-height: 400px;
@@ -161,7 +161,7 @@
   background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: 6px;
-  color: var(--primary);
+  color: var(--accent);
   text-decoration: none;
   font-weight: 500;
   transition: all 0.2s ease;
@@ -171,7 +171,7 @@
   background-color: var(--primary);
   color: var(--background);
   transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(239, 68, 68, 0.3);
+  box-shadow: 0 4px 8px rgba(221, 119, 108, 0.3);
 }
 
 .output-file-link i {
@@ -191,7 +191,7 @@
   overflow-x: auto;
   height: 300px;
   overflow-y: auto;
-  font-family: 'Courier New', Monaco, 'Cascadia Code', monospace;
+  font-family: var(--mono);
   font-size: 0.9em;
   line-height: 1.4;
   white-space: pre-wrap;
@@ -220,5 +220,5 @@
 }
 
 .preview-notice i {
-  color: var(--primary);
+  color: var(--accent);
 }

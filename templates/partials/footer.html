@@ -1,9 +1,9 @@
 <!-- Footer -->
-<footer class="mt-16 text-center text-xs opacity-70">
-    <p>&copy; 2025 {{ config.title }}. All rights reserved.</p>
+<footer class="mt-16 text-center text-xs muted">
+    <p>&copy; {{ now() | date(format='%Y') }} {{ config.title }}. All rights reserved.</p>
     <p class="mt-2">
         Backed by
-        <a href="https://github.com/datnguye/about" class="hover:text-[var(--primary)] transition-colors">
+        <a href="https://github.com/datnguye/about" class="hover:text-[var(--accent)] transition-colors">
             <i class="fab fa-github mr-1"></i>datnguye/about
         </a>
     </p>

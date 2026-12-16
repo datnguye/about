@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Create pagination controls
     if (totalPages > 1) {
         const nav = document.createElement('nav');
-        nav.className = 'mt-12 flex justify-center items-center space-x-4';
+        nav.className = 'mt-12 flex justify-center items-center gap-2 sm:gap-4';
         nav.id = 'pagination-controls';
         
         // Previous button
@@ -41,13 +41,13 @@ document.addEventListener('DOMContentLoaded', function() {
         for (let page = 1; page <= totalPages; page++) {
             if (page === currentPage) {
                 const span = document.createElement('span');
-                span.className = 'w-10 h-10 flex items-center justify-center bg-[var(--primary)] text-white rounded-lg font-semibold';
+                span.className = 'w-10 h-10 flex items-center justify-center bg-[var(--primary)] text-[var(--on-primary)] rounded-lg font-semibold';
                 span.textContent = page;
                 pageContainer.appendChild(span);
             } else {
                 const link = document.createElement('a');
                 link.href = `/blog/${page > 1 ? `?page=${page}` : ''}`;
-                link.className = 'w-10 h-10 flex items-center justify-center bg-[var(--card)] hover:bg-[var(--primary)] hover:text-white rounded-lg transition-colors';
+                link.className = 'w-10 h-10 flex items-center justify-center bg-[var(--card)] hover:bg-[var(--primary)] hover:text-[var(--on-primary)] rounded-lg transition-colors';
                 link.textContent = page;
                 pageContainer.appendChild(link);
             }
@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', function() {
 function createLink(href, text, iconClass, iconBefore) {
     const link = document.createElement('a');
     link.href = href;
-    link.className = 'px-4 py-2 bg-[var(--card)] rounded-lg hover:bg-[var(--primary)] hover:text-white transition-colors';
+    link.className = 'px-3 sm:px-4 py-2 whitespace-nowrap bg-[var(--card)] rounded-lg hover:bg-[var(--primary)] hover:text-[var(--on-primary)] transition-colors';
     
     const icon = document.createElement('i');
     icon.className = `fas ${iconClass} ${iconBefore ? 'mr-2' : 'ml-2'}`;
@@ -99,7 +99,7 @@ function createLink(href, text, iconClass, iconBefore) {
 // Helper function to create a disabled button
 function createDisabledButton(text, iconClass, iconBefore) {
     const span = document.createElement('span');
-    span.className = 'px-4 py-2 bg-[var(--card)] rounded-lg opacity-50 cursor-not-allowed';
+    span.className = 'px-3 sm:px-4 py-2 whitespace-nowrap bg-[var(--card)] rounded-lg opacity-50 cursor-not-allowed';
     
     const icon = document.createElement('i');
     icon.className = `fas ${iconClass} ${iconBefore ? 'mr-2' : 'ml-2'}`;

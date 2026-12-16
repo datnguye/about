@@ -1,0 +1,11 @@
+.error-code {
+  color: var(--accent);
+  font-size: clamp(6rem, 20vw, 11rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}

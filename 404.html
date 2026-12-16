@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B8KKFMX51L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Initialize with consent mode
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+
+  gtag('config', 'G-B8KKFMX51L');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | About | Dat Nguyen</title>
+    <meta name="description" content="Oops! The page you're looking for doesn't exist.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/tailwind.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="/css/style.css">
+
+    <link rel="stylesheet" href="/css/404.css">
+</head>
+<body class="font-sans">
+    <div class="container mx-auto px-4 py-3 max-w-6xl min-h-screen flex flex-col">
+        <!-- Navigation -->
+        
+        <div class="scene" aria-hidden="true">
+    <div class="wall wall-left"><div></div></div>
+    <div class="wall wall-right"><div></div></div>
+</div>
+
+<nav class="site-nav" aria-label="Main">
+    <div class="flex gap-1 items-center min-w-0">
+        <a href="/" class="flex items-center shrink-0 mr-1" aria-label="Home">
+            <img src="https://avatars.githubusercontent.com/u/11532257?v=4" alt="" class="w-9 h-9 rounded-lg">
+        </a>
+        <a href="/blog" class="nav-link" >Blog</a>
+        <a href="/roast" class="nav-link" >Roast</a>
+    </div>
+
+    <div id="nav-search" class="relative flex items-center shrink-0">
+        <button id="search-toggle" aria-label="Open search" aria-expanded="false" class="nav-link md:hidden">
+            <i class="fas fa-search"></i>
+        </button>
+        <div id="search-field" class="relative hidden md:block">
+            <input type="text" id="search-input" class="nav-search-input" placeholder="Press / to search" aria-label="Search the site">
+            <button id="search-button" class="absolute right-0 top-0 h-10 w-10 muted" aria-label="Search">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="search-results" class="absolute top-full mt-2 right-0 left-0 md:left-auto md:w-[36rem] bg-[var(--card)] border border-[var(--border)] rounded-xl shadow-xl p-4 hidden z-50">
+        <div class="flex justify-between items-center mb-3">
+            <h3 class="text-sm font-semibold">Search results</h3>
+            <button id="close-search" class="muted w-8 h-8" aria-label="Close search results">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div id="search-results-content" class="space-y-2 max-h-96 overflow-y-auto"></div>
+    </div>
+</nav>
+
+<script src="/js/search.js" defer></script>
+<script src="/js/nav-search.js" defer></script>
+
+        
+        <main class="flex-grow grid lg:grid-cols-2 gap-10 items-center py-8">
+            <div>
+                <p class="error-code">404</p>
+                <h1 class="text-2xl md:text-3xl font-bold mb-4">Whoops! This Page Went Missing</h1>
+                <p class="muted leading-relaxed mb-8">
+                    The page you're looking for went fishing in the data lake.
+                    Our SQL detectives found only a NULL value and it probably joined that exclusive club of "works on localhost but nowhere else."
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="/" class="btn btn-primary"><i class="fas fa-home"></i>Back to Home</a>
+                    <a href="/blog" class="btn"><i class="fas fa-blog"></i>Read Blog Posts</a>
+                </div>
+            </div>
+            <div class="session">
+                <div class="session-bar"><span>~/about</span><span>exit 404</span></div>
+                <div class="session-log">
+                    <p class="session-user">open this page</p>
+                    <div class="session-step">
+                        Query(pages)
+                        <div class="session-output"><span class="tok-key">SELECT</span> * <span class="tok-key">FROM</span> pages<br><span class="tok-key">WHERE</span> url = <span id="missing-url" class="tok-val">'/404'</span>;</div>
+                    </div>
+                    <p class="session-step">0 rows returned</p>
+                    <p class="session-step">Time to debug this query... <span class="cursor"></span></p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+<footer class="mt-16 text-center text-xs muted">
+    <p>&copy; 2026 About | Dat Nguyen. All rights reserved.</p>
+    <p class="mt-2">
+        Backed by
+        <a href="https://github.com/datnguye/about" class="hover:text-[var(--accent)] transition-colors">
+            <i class="fab fa-github mr-1"></i>datnguye/about
+        </a>
+    </p>
+</footer>
+    </div>
+    
+    <script src="/js/script.js"></script>
+    <script src="/js/404.js"></script>
+    
+    <!-- Cookie Consent -->
+    <!-- Cookie Consent CSS -->
+<link rel="stylesheet" href="/css/consent.css">
+
+<!-- Cookie Consent Popup -->
+<div id="cookie-consent-popup" class="cookie-consent-popup" style="display: none;">
+    <div class="cookie-consent-content">
+        <h3>We value your privacy</h3>
+        <p>We use cookies to enhance your browsing experience and analyze our traffic. By clicking "Accept All", you consent to our use of cookies.</p>
+        <div class="cookie-consent-buttons">
+            <button id="cookie-consent-reject" class="cookie-btn cookie-btn-reject">Reject All</button>
+            <button id="cookie-consent-accept" class="cookie-btn cookie-btn-accept">Accept All</button>
+        </div>
+        <a href="#" id="cookie-consent-manage" class="cookie-manage-link">Manage Preferences</a>
+    </div>
+</div>
+
+<!-- Cookie Preferences Modal -->
+<div id="cookie-preferences-modal" class="cookie-modal" style="display: none;">
+    <div class="cookie-modal-content">
+        <span class="cookie-modal-close">&times;</span>
+        <h2>Cookie Preferences</h2>
+        <div class="cookie-category">
+            <div class="cookie-category-header">
+                <h3>Necessary Cookies</h3>
+                <label class="cookie-switch">
+                    <input type="checkbox" checked disabled>
+                    <span class="cookie-slider"></span>
+                </label>
+            </div>
+            <p>These cookies are essential for the website to function properly.</p>
+        </div>
+        <div class="cookie-category">
+            <div class="cookie-category-header">
+                <h3>Analytics Cookies</h3>
+                <label class="cookie-switch">
+                    <input type="checkbox" id="analytics-consent">
+                    <span class="cookie-slider"></span>
+                </label>
+            </div>
+            <p>These cookies help us understand how visitors interact with our website.</p>
+        </div>
+        <div class="cookie-modal-buttons">
+            <button id="cookie-save-preferences" class="cookie-btn cookie-btn-save">Save Preferences</button>
+        </div>
+    </div>
+</div>
+
+<!-- Cookie Consent JavaScript -->
+<script src="/js/consent.js"></script>
+</body>
+</html>
